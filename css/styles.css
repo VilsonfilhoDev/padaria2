@@ -1,0 +1,738 @@
+/* ==========================================
+   VSL DEV - IDENTIDADE VISUAL
+   PALETA TERROSA
+========================================== */
+
+:root {
+    --creme: #F4E1C8;
+    --areia: #E0B98A;
+    --caramelo: #C58A55;
+    --marrom: #A0633B;
+    --cafe: #4F2E21;
+
+    --fundo-card: #60402F;
+    --fundo-escuro: #382017;
+}
+
+/* RESET GERAL */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Montserrat', sans-serif;
+}
+
+body {
+    background-color: var(--cafe);
+    color: var(--creme);
+    overflow-x: hidden;
+}
+
+/* ==========================================
+   CABEÇALHO
+========================================== */
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 50px;
+    background-color: rgba(79, 46, 33, 0.97);
+    position: fixed;
+    width: 100%;
+    top: 0;
+    left: 0;
+    z-index: 1000;
+    border-bottom: 1px solid rgba(224, 185, 138, 0.2);
+}
+
+header h1 {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 32px;
+    font-weight: 400;
+    letter-spacing: 2px;
+    color: var(--creme);
+}
+
+header h1 span {
+    color: var(--caramelo);
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+nav ul li a {
+    color: var(--creme);
+    text-decoration: none;
+    font-size: 14px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    transition: color 0.3s ease;
+}
+
+nav ul li a:hover {
+    color: var(--caramelo);
+}
+
+/* ==========================================
+   HERO PRINCIPAL
+========================================== */
+
+#hero {
+    height: 67vh;
+    background:
+        linear-gradient(rgba(79, 46, 33, 0.70),
+            rgba(79, 46, 33, 0.80)),
+        url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSHmFjLI6KrybjKwQBuEhqyWjHhB00Lie-nJZf648Jdhpw07L6WvzX0-4JQ&s=10') no-repeat center/cover;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-top: 80px;
+}
+
+#hero-content {
+    text-align: center;
+    max-width: 800px;
+    padding: 0 20px;
+}
+
+#hero-content h3 {
+    color: var(--areia);
+    font-size: 14px;
+    letter-spacing: 4px;
+    margin-bottom: 15px;
+    font-weight: 600;
+}
+
+#hero-content h1 {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 64px;
+    font-weight: 400;
+    letter-spacing: 2px;
+    line-height: 1.1;
+    margin-bottom: 20px;
+
+    color: var(--creme);
+
+    text-shadow:
+        2px 2px 0 var(--marrom),
+        4px 4px 0 rgba(79, 46, 33, 0.5);
+}
+
+#hero-content h1 span {
+    color: var(--caramelo);
+
+    text-shadow:
+        2px 2px 0 var(--creme),
+        4px 4px 0 rgba(79, 46, 33, 0.5);
+}
+
+#hero-content p {
+    font-size: 16px;
+    color: var(--creme);
+    line-height: 1.6;
+    margin-bottom: 35px;
+}
+
+/* BOTÃO HERO */
+
+.btn-hero {
+    display: inline-block;
+    background-color: var(--caramelo);
+    color: var(--cafe);
+    text-decoration: none;
+    padding: 15px 35px;
+    font-size: 14px;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    border-radius: 4px;
+    transition: all 0.3s ease;
+
+    box-shadow: 0 4px 15px rgba(197, 138, 85, 0.4);
+}
+
+.btn-hero:hover {
+    background-color: var(--creme);
+    color: var(--cafe);
+    transform: translateY(-2px);
+
+    box-shadow: 0 6px 20px rgba(244, 225, 200, 0.3);
+}
+
+/* ==========================================
+   APRESENTAÇÃO
+========================================== */
+
+#apresentacao {
+    padding: 80px 50px;
+    max-width: 900px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+#apresentacao h2 {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 42px;
+    color: var(--areia);
+    margin-bottom: 30px;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+
+    text-shadow: 2px 2px 0 rgba(224, 185, 138, 0.15);
+}
+
+#apresentacao p {
+    font-size: 16px;
+    color: var(--creme);
+    line-height: 1.8;
+    margin-bottom: 20px;
+}
+
+/* ==========================================
+   RODAPÉ
+========================================== */
+
+footer {
+    background-color: var(--fundo-escuro);
+    padding: 30px 20px;
+    text-align: center;
+
+    border-top: 1px solid rgba(224, 185, 138, 0.15);
+}
+
+footer p {
+    font-size: 13px;
+    color: var(--areia);
+}
+
+/* ==========================================
+   TÍTULO DOS PLANOS
+========================================== */
+
+#planos-titulo {
+    padding-top: 140px;
+    padding-bottom: 40px;
+    text-align: center;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+#planos-titulo h2 {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 52px;
+    color: var(--areia);
+    letter-spacing: 3px;
+    margin-bottom: 10px;
+}
+
+#planos-titulo p {
+    font-size: 16px;
+    color: var(--creme);
+}
+
+/* ==========================================
+   CONTAINER DOS PLANOS
+========================================== */
+
+#planos-container {
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    flex-wrap: wrap;
+    gap: 25px;
+
+    padding: 20px 50px 80px 50px;
+
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+/* CARTÕES */
+
+.card-plano {
+    background-color: var(--fundo-card);
+
+    border: 1px solid rgba(244, 225, 200, 0.12);
+    border-radius: 8px;
+
+    padding: 40px 30px;
+    width: 280px;
+
+    text-align: center;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card-plano:hover {
+    transform: translateY(-5px);
+
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+}
+
+/* PLANO EM DESTAQUE */
+
+.card-plano.destaque {
+    border: 2px solid var(--caramelo);
+    background-color: var(--fundo-card);
+
+    transform: scale(1.05);
+
+    box-shadow: 0 4px 25px rgba(197, 138, 85, 0.15);
+}
+
+.card-plano.destaque:hover {
+    transform: scale(1.05) translateY(-5px);
+
+    box-shadow: 0 10px 30px rgba(197, 138, 85, 0.25);
+}
+
+/* TÍTULOS DOS PLANOS */
+
+.card-plano h3 {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 28px;
+    letter-spacing: 1px;
+    margin-bottom: 20px;
+    color: var(--creme);
+}
+
+.card-plano.destaque h3 {
+    color: var(--areia);
+}
+
+/* PREÇOS */
+
+.card-plano .preco {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 46px;
+    color: var(--creme);
+    margin-bottom: 30px;
+}
+
+.card-plano .preco span {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 14px;
+    color: var(--areia);
+    text-transform: lowercase;
+}
+
+/* LISTA DE BENEFÍCIOS */
+
+.card-plano ul {
+    list-style: none;
+    margin-bottom: 40px;
+    text-align: left;
+}
+
+.card-plano ul li {
+    font-size: 14px;
+    color: var(--creme);
+    margin-bottom: 15px;
+
+    position: relative;
+    padding-left: 20px;
+
+    line-height: 1.4;
+}
+
+.card-plano ul li::before {
+    content: "✓";
+    position: absolute;
+    left: 0;
+
+    color: var(--caramelo);
+    font-weight: bold;
+}
+
+/* BOTÕES DOS PLANOS */
+
+.btn-plano {
+    display: block;
+
+    background-color: transparent;
+    color: var(--areia);
+
+    border: 2px solid var(--caramelo);
+    text-decoration: none;
+
+    padding: 12px 20px;
+
+    font-size: 13px;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+
+    border-radius: 4px;
+
+    transition: all 0.3s ease;
+    margin-top: auto;
+}
+
+.card-plano.destaque .btn-plano {
+    background-color: var(--caramelo);
+    color: var(--cafe);
+}
+
+.btn-plano:hover,
+.card-plano.destaque .btn-plano:hover {
+    background-color: var(--creme);
+    color: var(--cafe);
+    border-color: var(--creme);
+}
+
+/* ETIQUETA POPULAR */
+
+.badge-popular {
+    font-size: 11px;
+    font-weight: 700;
+
+    color: var(--areia);
+    letter-spacing: 2px;
+
+    margin-bottom: 8px;
+
+    display: block;
+    opacity: 0.9;
+
+    text-transform: uppercase;
+}
+
+/* ==========================================
+   GALERIA DE PROJETOS - VSL DEV
+========================================== */
+
+#hero-galeria {
+    height: 50vh;
+
+    background:
+        linear-gradient(rgba(79, 46, 33, 0.70),
+            rgba(79, 46, 33, 0.80)),
+        url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSHmFjLI6KrybjKwQBuEhqyWjHhB00Lie-nJZf648Jdhpw07L6WvzX0-4JQ&s=10') no-repeat center/cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding-top: 80px;
+    text-align: center;
+}
+
+/* SEÇÃO DA GALERIA */
+
+#galeria-projetos {
+    padding: 80px 50px;
+
+    max-width: 1300px;
+    margin: 0 auto;
+
+    text-align: center;
+}
+
+#galeria-projetos h2 {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 42px;
+
+    color: var(--areia);
+
+    margin-bottom: 40px;
+
+    text-transform: uppercase;
+    letter-spacing: 3px;
+}
+
+/* GRID */
+
+.grid-galeria {
+    display: grid;
+
+    grid-template-columns: repeat(auto-fit,
+            minmax(320px, 1fr));
+
+    gap: 30px;
+}
+
+/* CARTÕES DA GALERIA */
+
+.card-galeria {
+    background-color: var(--fundo-card);
+
+    border: 1px solid rgba(244, 225, 200, 0.12);
+
+    border-radius: 8px;
+    overflow: hidden;
+
+    text-align: left;
+
+    transition:
+        transform 0.3s ease,
+        border-color 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+.card-galeria:hover {
+    transform: translateY(-5px);
+
+    border-color: var(--caramelo);
+
+    box-shadow: 0 8px 25px rgba(197, 138, 85, 0.25);
+}
+
+/* IMAGENS */
+
+.card-galeria img {
+    width: 100%;
+    height: 240px;
+
+    object-fit: cover;
+    display: block;
+
+    border-bottom: 1px solid rgba(244, 225, 200, 0.12);
+}
+
+/* INFORMAÇÕES DOS PROJETOS */
+
+.card-info {
+    padding: 25px;
+}
+
+.card-info h3 {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 26px;
+
+    color: var(--creme);
+
+    letter-spacing: 1px;
+    margin-bottom: 10px;
+}
+
+.card-info p {
+    font-size: 14px;
+    color: var(--areia);
+
+    line-height: 1.6;
+}
+
+/* ==========================================
+   SEÇÃO SOBRE E OBJETIVOS
+========================================== */
+
+.secao-container {
+    padding: 60px 50px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.sobre-grid {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 30px;
+    align-items: center;
+}
+
+.sobre-texto h2, #funcionalidades h2 {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 38px;
+    color: var(--areia);
+    margin-bottom: 15px;
+}
+
+.sobre-texto p {
+    line-height: 1.8;
+    color: var(--creme);
+}
+
+.objetivos-card {
+    background-color: var(--fundo-card);
+    border: 1px solid rgba(244, 225, 200, 0.2);
+    border-radius: 8px;
+    padding: 25px;
+}
+
+.objetivos-card h3 {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 24px;
+    color: var(--areia);
+    margin-bottom: 15px;
+}
+
+.objetivos-card ul {
+    list-style: none;
+}
+
+.objetivos-card ul li {
+    margin-bottom: 10px;
+    color: var(--creme);
+    display: flex;
+    align-items: center;
+}
+
+.objetivos-card ul li::before {
+    content: "✓";
+    color: var(--caramelo);
+    margin-right: 10px;
+    font-weight: bold;
+}
+
+/* ==========================================
+   FUNCIONALIDADES
+========================================== */
+
+#funcionalidades {
+    text-align: center;
+}
+
+.grid-funcionalidades {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+    margin-top: 30px;
+}
+
+.card-funcionalidade {
+    background-color: var(--fundo-card);
+    border: 1px solid rgba(244, 225, 200, 0.12);
+    border-radius: 8px;
+    padding: 30px 20px;
+    transition: transform 0.3s ease;
+}
+
+.card-funcionalidade:hover {
+    transform: translateY(-5px);
+    border-color: var(--caramelo);
+}
+
+.card-funcionalidade .icone {
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+
+.card-funcionalidade h3 {
+    font-size: 16px;
+    color: var(--creme);
+}
+.grid-funcionalidades {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+    margin-top: 30px;
+}
+
+.card-funcionalidade p {
+    font-size: 13px;
+    color: var(--creme);
+    margin-top: 10px;
+    line-height: 1.4;
+}
+
+/* ==========================================
+   PÁGINA DE CONTATO E FORMULÁRIO
+========================================== */
+
+#contato-secao {
+    padding-top: 130px;
+    text-align: center;
+}
+
+#contato-secao h2 {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 42px;
+    color: var(--areia);
+    margin-bottom: 10px;
+}
+
+.subtitulo-contato {
+    color: var(--creme);
+    font-size: 15px;
+    margin-bottom: 40px;
+}
+
+.contato-wrapper {
+    display: flex;
+    justify-content: center;
+}
+
+.form-card {
+    background-color: var(--fundo-card);
+    border: 1px solid rgba(244, 225, 200, 0.15);
+    border-radius: 8px;
+    padding: 40px;
+    width: 100%;
+    max-width: 600px;
+    text-align: left;
+}
+
+.campo-grupo {
+    margin-bottom: 20px;
+}
+
+.campo-grupo label {
+    display: block;
+    font-size: 13px;
+    color: var(--areia);
+    font-weight: 700;
+    margin-bottom: 8px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.campo-grupo input,
+.campo-grupo textarea {
+    width: 100%;
+    padding: 12px 15px;
+    background-color: var(--cafe);
+    border: 1px solid rgba(244, 225, 200, 0.2);
+    border-radius: 4px;
+    color: var(--creme);
+    font-size: 14px;
+    outline: none;
+    transition: border-color 0.3s ease;
+}
+
+.campo-grupo input:focus,
+.campo-grupo textarea:focus {
+    border-color: var(--caramelo);
+}
+
+.btn-enviar {
+    width: 100%;
+    border: none;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+/* ALERTAS JAVASCRIPT */
+
+.alerta-escondido {
+    display: none;
+}
+
+.alerta-sucesso {
+    background-color: rgba(46, 125, 50, 0.2);
+    border: 1px solid #4CAF50;
+    color: #81C784;
+    padding: 12px;
+    border-radius: 4px;
+    margin-bottom: 20px;
+    font-size: 14px;
+    text-align: center;
+}
+
+.alerta-erro {
+    background-color: rgba(198, 40, 40, 0.2);
+    border: 1px solid #E53935;
+    color: #EF9A9A;
+    padding: 12px;
+    border-radius: 4px;
+    margin-bottom: 20px;
+    font-size: 14px;
+    text-align: center;
+}
